@@ -1,0 +1,1 @@
+{"description":"BeautyLab — beauty-tech experiments for inclusive shade matching, by Chimdindu Okenyi.","name":"beautylab","private":true,"scripts":{"demo":"node --experimental-strip-types src/demo.ts","test":"node --experimental-strip-types --test tests/*.test.ts"},"type":"module","version":"0.1.0"}

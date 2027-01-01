@@ -1,0 +1,565 @@
+{
+  "note": "Demo dataset: approximate shade colors for prototype matching; not affiliated with listed brands.",
+  "shades": [
+    {
+      "id": "fenty-01",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "10",
+      "undertone": "cool",
+      "finish": "matte",
+      "hex": "#F2E1CE",
+      "monkBand": 1
+    },
+    {
+      "id": "fenty-02",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "20",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#EDD5BC",
+      "monkBand": 2
+    },
+    {
+      "id": "fenty-03",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "30",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#E7C7A8",
+      "monkBand": 3
+    },
+    {
+      "id": "fenty-04",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "40",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#DEB78F",
+      "monkBand": 3
+    },
+    {
+      "id": "fenty-05",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "50",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#D2A478",
+      "monkBand": 4
+    },
+    {
+      "id": "fenty-06",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "60",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#C4905F",
+      "monkBand": 5
+    },
+    {
+      "id": "fenty-07",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "70",
+      "undertone": "olive",
+      "finish": "matte",
+      "hex": "#B47D4E",
+      "monkBand": 6
+    },
+    {
+      "id": "fenty-08",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "80",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#A1693D",
+      "monkBand": 7
+    },
+    {
+      "id": "fenty-09",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "90",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#8B5530",
+      "monkBand": 8
+    },
+    {
+      "id": "fenty-10",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "100",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#734326",
+      "monkBand": 8
+    },
+    {
+      "id": "fenty-11",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "110",
+      "undertone": "cool",
+      "finish": "matte",
+      "hex": "#5A331D",
+      "monkBand": 9
+    },
+    {
+      "id": "fenty-12",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "120",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#422413",
+      "monkBand": 10
+    },
+    {
+      "id": "e.l.f.-01",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 01",
+      "undertone": "neutral",
+      "finish": "satin",
+      "hex": "#F6E3CE",
+      "monkBand": 1
+    },
+    {
+      "id": "e.l.f.-02",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 02",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#F1D7BC",
+      "monkBand": 2
+    },
+    {
+      "id": "e.l.f.-03",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 03",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#EBC9A8",
+      "monkBand": 3
+    },
+    {
+      "id": "e.l.f.-04",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 04",
+      "undertone": "neutral",
+      "finish": "satin",
+      "hex": "#E2B98F",
+      "monkBand": 3
+    },
+    {
+      "id": "e.l.f.-05",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 05",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#D6A678",
+      "monkBand": 4
+    },
+    {
+      "id": "e.l.f.-06",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 06",
+      "undertone": "olive",
+      "finish": "satin",
+      "hex": "#C8925F",
+      "monkBand": 5
+    },
+    {
+      "id": "e.l.f.-07",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 07",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#B87F4E",
+      "monkBand": 6
+    },
+    {
+      "id": "e.l.f.-08",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 08",
+      "undertone": "neutral",
+      "finish": "satin",
+      "hex": "#A56B3D",
+      "monkBand": 7
+    },
+    {
+      "id": "e.l.f.-09",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 09",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#8F5730",
+      "monkBand": 8
+    },
+    {
+      "id": "e.l.f.-10",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 10",
+      "undertone": "cool",
+      "finish": "satin",
+      "hex": "#774526",
+      "monkBand": 8
+    },
+    {
+      "id": "e.l.f.-11",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 11",
+      "undertone": "neutral",
+      "finish": "satin",
+      "hex": "#5E351D",
+      "monkBand": 9
+    },
+    {
+      "id": "e.l.f.-12",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 12",
+      "undertone": "cool",
+      "finish": "satin",
+      "hex": "#462613",
+      "monkBand": 10
+    },
+    {
+      "id": "rare-01",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 01",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#FBE5CE",
+      "monkBand": 1
+    },
+    {
+      "id": "rare-02",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 02",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#F6D9BC",
+      "monkBand": 2
+    },
+    {
+      "id": "rare-03",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 03",
+      "undertone": "neutral",
+      "finish": "dewy",
+      "hex": "#F0CBA8",
+      "monkBand": 3
+    },
+    {
+      "id": "rare-04",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 04",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#E7BB8F",
+      "monkBand": 3
+    },
+    {
+      "id": "rare-05",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 05",
+      "undertone": "olive",
+      "finish": "dewy",
+      "hex": "#DBA878",
+      "monkBand": 4
+    },
+    {
+      "id": "rare-06",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 06",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#CD945F",
+      "monkBand": 5
+    },
+    {
+      "id": "rare-07",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 07",
+      "undertone": "neutral",
+      "finish": "dewy",
+      "hex": "#BD814E",
+      "monkBand": 6
+    },
+    {
+      "id": "rare-08",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 08",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#AA6D3D",
+      "monkBand": 7
+    },
+    {
+      "id": "rare-09",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 09",
+      "undertone": "cool",
+      "finish": "dewy",
+      "hex": "#945930",
+      "monkBand": 8
+    },
+    {
+      "id": "rare-10",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 10",
+      "undertone": "neutral",
+      "finish": "dewy",
+      "hex": "#7C4726",
+      "monkBand": 8
+    },
+    {
+      "id": "rare-11",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 11",
+      "undertone": "cool",
+      "finish": "dewy",
+      "hex": "#63371D",
+      "monkBand": 9
+    },
+    {
+      "id": "rare-12",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 12",
+      "undertone": "neutral",
+      "finish": "dewy",
+      "hex": "#4B2813",
+      "monkBand": 10
+    },
+    {
+      "id": "maybelline-01",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 01",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#F8E4CE",
+      "monkBand": 1
+    },
+    {
+      "id": "maybelline-02",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 02",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#F3D8BC",
+      "monkBand": 2
+    },
+    {
+      "id": "maybelline-03",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 03",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#EDCAA8",
+      "monkBand": 3
+    },
+    {
+      "id": "maybelline-04",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 04",
+      "undertone": "olive",
+      "finish": "matte",
+      "hex": "#E4BA8F",
+      "monkBand": 3
+    },
+    {
+      "id": "maybelline-05",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 05",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#D8A778",
+      "monkBand": 4
+    },
+    {
+      "id": "maybelline-06",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 06",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#CA935F",
+      "monkBand": 5
+    },
+    {
+      "id": "maybelline-07",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 07",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#BA804E",
+      "monkBand": 6
+    },
+    {
+      "id": "maybelline-08",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 08",
+      "undertone": "cool",
+      "finish": "matte",
+      "hex": "#A76C3D",
+      "monkBand": 7
+    },
+    {
+      "id": "maybelline-09",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 09",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#915830",
+      "monkBand": 8
+    },
+    {
+      "id": "maybelline-10",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 10",
+      "undertone": "cool",
+      "finish": "matte",
+      "hex": "#794626",
+      "monkBand": 8
+    },
+    {
+      "id": "maybelline-11",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 11",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#60361D",
+      "monkBand": 9
+    },
+    {
+      "id": "maybelline-12",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 12",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#482713",
+      "monkBand": 10
+    },
+    {
+      "id": "fenty-13",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "130",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#341B0E",
+      "monkBand": 9
+    },
+    {
+      "id": "fenty-14",
+      "brand": "Fenty Beauty",
+      "product": "Pro Filt'r Soft Matte",
+      "shade": "140",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#241209",
+      "monkBand": 10
+    },
+    {
+      "id": "e.l.f.-13",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 13",
+      "undertone": "warm",
+      "finish": "satin",
+      "hex": "#341B0E",
+      "monkBand": 9
+    },
+    {
+      "id": "e.l.f.-14",
+      "brand": "e.l.f.",
+      "product": "Flawless Satin",
+      "shade": "Shade 14",
+      "undertone": "neutral",
+      "finish": "satin",
+      "hex": "#241209",
+      "monkBand": 10
+    },
+    {
+      "id": "rare-13",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 13",
+      "undertone": "warm",
+      "finish": "dewy",
+      "hex": "#341B0E",
+      "monkBand": 9
+    },
+    {
+      "id": "rare-14",
+      "brand": "Rare Beauty",
+      "product": "Liquid Touch",
+      "shade": "Shade 14",
+      "undertone": "neutral",
+      "finish": "dewy",
+      "hex": "#241209",
+      "monkBand": 10
+    },
+    {
+      "id": "maybelline-13",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 13",
+      "undertone": "warm",
+      "finish": "matte",
+      "hex": "#341B0E",
+      "monkBand": 9
+    },
+    {
+      "id": "maybelline-14",
+      "brand": "Maybelline",
+      "product": "Fit Me Matte",
+      "shade": "Shade 14",
+      "undertone": "neutral",
+      "finish": "matte",
+      "hex": "#241209",
+      "monkBand": 10
+    }
+  ]
+}
